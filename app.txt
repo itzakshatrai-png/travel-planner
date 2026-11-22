@@ -1,3 +1,4 @@
 adding text for practical
 first file txt for practical 3
 second line
+third line
